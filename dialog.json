@@ -1,4 +1,7 @@
 {
+  "online": true,
+  "refresh_interval_days": 7,
+
   "title": "Join Our Telegram",
   "title_show": true,
 
