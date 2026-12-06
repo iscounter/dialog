@@ -1,0 +1,46 @@
+{
+  "title": "Join Our Telegram",
+  "title_show": true,
+
+  "subtitle": "Get the latest updates, exclusive mods, and more awesome apps directly on our channel.",
+  "subtitle_show": true,
+
+  "primary_text": "Join",
+  "primary_show": true,
+
+  "secondary_text": "More Mods App",
+  "secondary_show": false,
+
+  "dismiss_text": "Maybe Later",
+  "dismiss_show": false,
+
+  "chip_1": "Mods App",
+  "chip_1_show": true,
+  "chip_2": "Free Apps",
+  "chip_2_show": true,
+  "chip_3": "Early Access",
+  "chip_3_show": true,
+
+  "telegram_url": "https://t.me/mychannel2026",
+  "telegram_url_show": true,
+
+  "more_mods_url": "https://t.me/mychannel2026",
+  "more_mods_url_show": false,
+
+  "avatar_base64": "",
+  "banner_base64": "",
+  "banner_height_dp": 190,
+  "show_banner": true,
+
+  "theme_mode": "auto",
+
+  "show_close": false,
+  "show_verified_badge": true,
+  "show_one_time_only": false,
+  "cancelable": false,
+  "cancel_on_touch_outside": false,
+  "dim_amount": 0.6,
+
+  "accent_start": "#2AABEE",
+  "accent_end": "#229ED9"
+}
